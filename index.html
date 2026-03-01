@@ -3,84 +3,114 @@
 <head>
     <meta charset="UTF-8">
     <title>Ника Жучкова</title>
+    <link href="styles.css" rel="stylesheet"/>
 </head>
 <body>
-<table>
-    <tr>
-        <td>
-            <img src="https://scontent.fdnk3-1.fna.fbcdn.net/v/t39.30808-6/593272503_1504052274612578_3457442909543916960_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=dd6889&_nc_ohc=7jmw5DitOTgQ7kNvwH6oshK&_nc_oc=AdlGaE5EroJrT80EfjlKOMSvCr1w11lSUdb9rCLcHO2aneXPniuOZxAyx72lkL8k4nc&_nc_zt=23&_nc_ht=scontent.fdnk3-1.fna&_nc_gid=5JDd1-UUL7LJ4tRxEOmd6Q&oh=00_Afu4NeGFXUBrpKdIivU9zSka0lGSVtouXidLoaLSHiyVZw&oe=69A52F13"
-                 width="200" height="300" alt="моя фотография"/>
-        </td>
-        <td>
+<div class="container">
+    <div class="info">
+        <img src="https://scontent.fdnk3-1.fna.fbcdn.net/v/t39.30808-6/593272503_1504052274612578_3457442909543916960_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=dd6889&_nc_ohc=7jmw5DitOTgQ7kNvwH6oshK&_nc_oc=AdlGaE5EroJrT80EfjlKOMSvCr1w11lSUdb9rCLcHO2aneXPniuOZxAyx72lkL8k4nc&_nc_zt=23&_nc_ht=scontent.fdnk3-1.fna&_nc_gid=5JDd1-UUL7LJ4tRxEOmd6Q&oh=00_Afu4NeGFXUBrpKdIivU9zSka0lGSVtouXidLoaLSHiyVZw&oe=69A52F13"
+             alt="моя фотография" class="avatar"/>
+
+        <div class="info-text">
             <h1>Ника Жучкова</h1>
             <p>Я спортсменка, занимаюсь фехтованием</p>
             <p>Я люблю путешествовать, пробовать новые блюда и заниматься спортом</p>
-        </td>
-    </tr>
-</table>
-<hr>
-<h2>Мои социальные сети</h2>
-<ul type="square">
-    <li>
-        <a href="https://instagram.com/n1k1ms" target="_blank">Instagram</a>
-    </li>
-    <li>
-        <a href="https://t.me/n1k1ms" target="_blank">Telegram</a>
-    </li>
-</ul>
-<hr>
-<h2>Мои хобби</h2>
-<ol>
-    <li>Спорт</li>
-    <li>Приготовление еды</li>
-    <li>Скульптурирование</li>
-    <li>Путешествия</li>
-</ol>
-<hr>
-<h2>Опыт в спорте</h2>
-<table>
-    <tr>
-        <th>Клуб</th>
-        <th>Должность</th>
-        <th>Год</th>
-    </tr>
-    <tr>
-        <td>Унифехт</td>
-        <td>Спортсмен</td>
-        <td>2016-2026</td>
-    </tr>
-    <tr>
-        <td>Вольная борьба</td>
-        <td>Спортсмен</td>
-        <td>2016-2017</td>
-    </tr>
-</table>
-<hr>
-<h2>Рецепты еды</h2>
-<a href="Рецепты.html">Посмотреть список</a>
-<h2>Cвязаться со мной</h2>
-<form action="/">
-    <label for="name">Ваше имя:</label>
-    <input type="text"
-           placeholder="Введите ваше имя...">
-    <br>
-    <label for="email">Ваше Email:</label>
-    <input type="email"
-           id="email"
-           placeholder="Введите ваш email">
 
-    <br>
+            <h4>Мои социальные сети</h4>
 
-    <label for="text">Ваше сообщение:</label>
-    <textarea id="text"
-              cols="30"
-              rows="10"
-              placeholder="Введите ваше сообщение...">
+            <a href="https://instagram.com/n1k1ms" target="_blank">Instagram</a>
+            |
+            <a href="https://t.me/n1k1ms" target="_blank">Telegram</a>
+        </div>
+    </div>
+
+    <div class="card bg-blue">
+        <h2>Мои хобби</h2>
+        <ol class="list">
+            <li>Спорт</li>
+            <li>Приготовление еды</li>
+            <li>Разные виды изобразительного исскуства</li>
+            <li>Путешествия</li>
+            <li>Чтение</li>
+        </ol>
+    </div>
+
+    <div class="card bg-white">
+        <h2>Опыт в спорте</h2>
+        <table class="table">
+
+            <tr>
+                <td>Школа им.Репина</td>
+                <td>Ученик</td>
+                <td>2014-2015</td>
+            </tr>
+            <tr>
+                <td>Танцы</td>
+                <td>Спортсмен</td>
+                <td>2014-2016</td>
+            </tr>
+            <tr>
+                <td>MMA</td>
+                <td>Спортсмен</td>
+                <td>2016-2017</td>
+            </tr>
+            <tr>
+                <td>Унифехт</td>
+                <td>Спортсмен</td>
+                <td>2016-now</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="card bg-purple">
+        <h2>Рецепты десертов</h2>
+        <ul class="link-list">
+            <li>
+                <a href="https://www.youtube.com/watch?v=ZZoLlQNdp7Q">Easy Tiramisu Recipe</a>
+            </li>
+
+            <li>
+                <a href="https://www.youtube.com/watch?v=X9hKRIQ3uxc">The BEST Fudgy Brownie Recipe</a>
+            </li>
+        </ul>
+    </div>
+    <div class="contact">
+        <h2>Cвязаться со мной</h2>
+
+        <form action="/">
+            <div class="row">
+                <div class="form-group">
+                    <label for="name">Ваше имя:</label>
+                    <input type="text"
+                           placeholder="Введите ваше имя...">
+                </div>
+                <div class="form-group">
+                    <label for="email">Ваше email:</label>
+                    <input type="email"
+                           id="email"
+                           placeholder="Введите ваш email">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="text">Ваше сообщение:</label>
+                <textarea id="text"
+                          cols="30"
+                          rows="10"
+                          placeholder="Введите ваше сообщение...">
 </textarea>
+            </div>
 
-    <br>
+            <input class="btn" type="submit" value="Связаться">
+        </form>
+    </div>
+</div>
 
-    <input type="submit" value="Связаться">
-</form>
+
+<div class="position">
+    <div class="box"></div>
+</div>
+<div style="margin-bottom: 500px;"></div>
+
+
 </body>
 </html>
