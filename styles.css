@@ -1,0 +1,193 @@
+body {
+    background-color: #c1c1ed;
+    color: #0f141e;
+
+    font-size: 16px;
+    font-weight: normal;
+    font-family: Cambria, "Times New Roman", serif;
+}
+
+a {
+    color: #040531;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+a:active {
+    color: #110a81;
+}
+
+a:visited {
+    color: #474646;
+}
+
+.avatar {
+    width: 200px;
+    height: 300px;
+    border-radius: 15px;
+    box-shadow: 4px 4px 14px 0 rgba(0, 0, 0, 0.25);
+}
+
+.info p {
+    color: #040531;
+    font-style: italic;
+}
+
+.info {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+@media ( max-width: 700px) {
+    .info {
+        text-align: center;
+        display: block;
+    }
+}
+
+.info-text {
+    margin-left: 40px;
+}
+
+.info-text h4 {
+    margin-bottom: 10px;
+}
+
+/* Box Model */
+.container {
+    max-width: 750px;
+    margin: auto;
+    padding-top: 30px;
+}
+
+.social {
+    background-color: darkgrey;
+    padding: 15px;
+    border: 5px solid #040531;
+    margin: 20px;
+}
+
+/*.box-model div {
+    float: left;
+    background-color: #000;
+    bo
+    height: 200px;
+    width: 25%;
+}*/
+
+
+.card {
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+
+
+.bg-blue {
+    background-color: #7c7fe8;
+}
+
+.bg-white {
+    background-color: #ededed;
+}
+
+.bg-purple {
+    background-color: #9b9ee6;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.list {
+    padding: 0 20px;
+}
+
+.list li {
+    color: #474646;
+    margin-bottom: 10px;
+}
+
+.table {
+    width: 100%;
+}
+
+.table td {
+    margin-bottom: 10px;
+}
+
+.link-list {
+    list-style: none;
+    padding: 0;
+}
+
+.link-list li {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #474646;
+    padding-bottom: 5px;
+}
+
+.contact h2 {
+    text-align: center;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    color: #0f141e;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    background: transparent;
+    border-bottom: 1px solid #474646;
+    color: #000;
+    padding: 15px 0 10px 0;
+    outline: none;
+    font-family: inherit;
+}
+
+.row {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.row > .form-group {
+    width: 50%;
+    margin-right: 20px;
+}
+
+.btn {
+    background: black;
+    padding: 15px 20px;
+    color: white;
+    border: none;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/*.position {
+   position: relative;
+    border: 4px solid black;
+    margin-top: 40px;
+    padding: 20px;
+    height: 300px;
+}
+
+.box {
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    background: #110a81 ;
+} */
