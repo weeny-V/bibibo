@@ -89,11 +89,10 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin: 40px auto 0;
+    margin: 40px auto 111px;
     padding-left: 113px;
     gap: 20px;
     height: 672px;
-    margin-bottom: 111px;
 }
 
 .hero::before {
@@ -146,9 +145,9 @@ body {
     height: auto;
 }
 
-.functionality{
-    justify-content: space-between;
+.functionality {
     display: flex;
+    margin-bottom: 100px;
 
 }
 
@@ -168,8 +167,74 @@ body {
     line-height: 36px;
 }
 
-.functionality-btn {
+.functionality-link {
      color: #079FD0;
      border: 2px;
+     font-family: "Montserrat", sans-serif;
+     text-decoration: none;
+     font-size: 18px;
+     line-height: 35px;
+}
+
+.functionality-content {
+    max-width: 500px;
+    margin-left: 80px;
+    /*margin-top: 10px;*/
+    align-items: flex-start;
+}
+
+.functionality-link::after {
+    content: "❯";
+    margin-left: 10px ;
+    border: 2px;
+
+}
+
+.companion {
+    display: flex;
+    align-items: flex-start;
+    max-width: 1340px;
+    gap: 80px;
+    margin: 0 auto 100px;
+}
+
+.companion-content {
+    max-width: 500px;
+    margin-left: 80px;
+}
+
+.companion-image img {
+    width: 611px;
+    height: 436px;
+}
+
+.companion-title {
+    display: flex;
     font-family: "Montserrat", sans-serif;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 50px;
+    color: #079FD0
+}
+
+.companion-description{
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 36px;
+}
+
+.companion-link {
+    color: #079FD0;
+    border: 2px;
+    font-family: "Montserrat", sans-serif;
+    text-decoration: none;
+    font-size: 18px;
+    line-height: 35px;
+}
+
+.companion-link::after {
+    content: "❯";
+    margin-left: 10px ;
+    border: 2px;
 }
