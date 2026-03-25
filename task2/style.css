@@ -1,3 +1,9 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 html {
     display: flex;
     width: 100%;
@@ -7,7 +13,8 @@ html {
 
 body {
     display: flex;
-    width: 1340px;
+    align-items: center;
+    width: 100%;
     flex-direction: column;
     height: 100%;
 }
@@ -17,6 +24,7 @@ body {
     align-items: center;
     margin: 17px 50px;
     width: 100%;
+    max-width: 1340px;
     position: relative;
     box-sizing: content-box;
     z-index: 10;
@@ -80,6 +88,7 @@ body {
 
 .main-container {
     width: 100%;
+    max-width: 1340px;
     padding: 0 0 0 50px;
     box-sizing: content-box;
 }
@@ -147,6 +156,7 @@ body {
 
 .functionality {
     display: flex;
+    justify-content: space-between;
     margin-bottom: 100px;
 
 }
@@ -165,6 +175,8 @@ body {
     font-size: 24px;
     font-weight: 300;
     line-height: 36px;
+    margin-top: 40px;
+    margin-bottom: 31px;
 }
 
 .functionality-link {
@@ -177,7 +189,7 @@ body {
 }
 
 .functionality-content {
-    max-width: 500px;
+    max-width: 548px;
     margin-left: 80px;
     /*margin-top: 10px;*/
     align-items: flex-start;
@@ -192,15 +204,15 @@ body {
 
 .companion {
     display: flex;
-    align-items: flex-start;
     max-width: 1340px;
-    gap: 80px;
-    margin: 0 auto 100px;
+    /*gap: 80px;*/
+    margin: 0 auto 111px;
+    justify-content: space-between;
 }
 
 .companion-content {
-    max-width: 500px;
-    margin-left: 80px;
+    max-width: 431px;
+    margin-left: 112px;
 }
 
 .companion-image img {
@@ -222,6 +234,8 @@ body {
     font-size: 24px;
     font-weight: 300;
     line-height: 36px;
+    margin-top: 40px;
+    margin-bottom: 31px;
 }
 
 .companion-link {
@@ -239,8 +253,8 @@ body {
     border: 2px;
 }
 
-.feature {
-    margin: 80px 0 120px;
+.features {
+    margin: 0 0 63px 0;
 }
 
 .feature-title {
@@ -250,7 +264,7 @@ body {
     font-weight: 400;
     line-height: 50px;
     color: #079FD0;
-    margin: 0 auto 60px;
+    margin: 0 0 100px 0;
     /*text-decoration: none;*/
 }
 
@@ -261,22 +275,25 @@ body {
 }
 
 .feature-card {
-    flex: 1;
+    /*flex: 1;*/
     display: flex;
     flex-direction: column;
+    width: 380px;
+}
+
+.feature-card:last-child {
+    width: 432px;
 }
 
 .feature-card img {
-    margin-bottom: 25px;
+    margin-bottom: 49px;
     object-fit: cover;
     overflow: hidden;
-    /*border-radius: 8px;*/
-    width: 432px;
     height: 286px;
 }
 .feature-card h3 {
     font-size: 30px;
-    margin-bottom: 10px;
+    margin-bottom: 40px;
     font-family: "Montserrat", sans-serif;
     color:#079FD0;
     font-weight: 400;
@@ -291,6 +308,7 @@ body {
 }
 
 .feature-list {
+    display: flex;
     justify-content: space-between;
 }
 .feature-link {
@@ -312,4 +330,40 @@ body {
     content: "❯";
     margin-left: 8px;
     font-size: 18px;
+}
+
+.footer {
+    display: flex;
+    width: 100%;
+    background: #C4C4C433;
+    padding: 50px 20px 51px 52px;
+    justify-content: space-between;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 200px;
+}
+
+.about,
+.info,
+.support {
+    display: flex;
+    flex-direction: column;
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 45px;
+}
+
+.footer-link {
+    color: #000;
+    text-decoration: none;
+}
+
+.footer-copyright {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    line-height: 20px;
 }
